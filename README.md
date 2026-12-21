@@ -109,6 +109,7 @@ Agents that research accounts, write outreach, and work a pipeline.
 - **[Clay](https://www.clay.com/)** — Enriches account lists from many data sources and runs research agents over each row. `Freemium` `Web` `API`
 - **[Qualified](https://www.qualified.com/)** — Website agent that engages visitors, qualifies them, and books meetings straight into a calendar. `Paid` `Web`
 - **[Regie.ai](https://www.regie.ai/)** — Prospecting agent that generates sequences and works the low-priority half of a lead list. `Paid` `Web`
+- **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - **[Unify](https://www.unifygtm.com/)** — Finds accounts showing buying intent and runs research and outreach agents against them. `Paid` `Web`
 
 ## Data and analytics agents
